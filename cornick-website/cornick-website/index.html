@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Meet your new favorite crunchy snack. Discover Cornick and send us your order.">
+  <title>CORNICK — Big Crunch. Bold Flavor.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#21180f;--cream:#fff8e9;--paper:#fffdf7;--orange:#ed6b22;--gold:#f6bd3d;--muted:#776b5d;--green:#324d35}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif}
+    a{color:inherit;text-decoration:none} img{display:block;max-width:100%} .wrap{width:min(1160px,calc(100% - 44px));margin:auto}
+    .topline{background:var(--green);color:#fff7e7;text-align:center;padding:10px 16px;font-size:12px;letter-spacing:.13em;text-transform:uppercase;font-weight:700}
+    header{position:sticky;top:0;z-index:20;background:rgba(255,248,233,.92);backdrop-filter:blur(14px);border-bottom:1px solid rgba(33,24,15,.08)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between}
+    .brand{font-weight:900;font-size:24px;letter-spacing:.08em}.brand span{color:var(--orange)}
+    .navlinks{display:flex;align-items:center;gap:30px;font-size:13px;font-weight:700}.navlinks a:hover{color:var(--orange)}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--orange);color:white;border:0;border-radius:999px;padding:14px 23px;font-weight:800;font-size:13px;letter-spacing:.02em;cursor:pointer;transition:.2s}
+    .nav-cta:hover,.btn:hover{background:#c95112;transform:translateY(-2px)}
+    .hero{padding:62px 0 76px;overflow:hidden;position:relative}
+    .hero:before{content:"";position:absolute;width:500px;height:500px;border-radius:50%;background:#f9e6b7;right:-180px;top:10px;z-index:0}
+    .hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1.03fr;align-items:center;gap:48px}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--green);font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+    .eyebrow:before{content:"";width:25px;height:2px;background:var(--orange)}
+    h1,h2,h3,p{margin-top:0} h1{font-family:"Playfair Display",serif;font-size:clamp(52px,7vw,88px);line-height:.98;letter-spacing:-.055em;margin:20px 0}
+    h1 em{font-style:normal;color:var(--orange)} .hero-copy{font-size:17px;line-height:1.8;color:var(--muted);max-width:470px}
+    .hero-actions{display:flex;align-items:center;gap:20px;margin-top:28px;flex-wrap:wrap}.text-link{font-weight:800;font-size:13px;border-bottom:1px solid var(--ink);padding:8px 0}
+    .hero-note{display:flex;align-items:center;gap:10px;margin-top:38px;color:var(--muted);font-size:12px}.spark{color:var(--orange);font-size:22px}
+    .hero-photo{position:relative}.hero-photo img{width:100%;height:500px;object-fit:cover;border-radius:46% 46% 24px 24px;box-shadow:0 24px 60px rgba(81,49,12,.18)}
+    .stamp{position:absolute;bottom:22px;left:-28px;width:112px;height:112px;border-radius:50%;background:var(--gold);display:grid;place-items:center;text-align:center;font-size:12px;font-weight:900;line-height:1.25;transform:rotate(-12deg);border:5px solid var(--cream)}
+    .ticker{background:var(--orange);color:white;overflow:hidden;padding:15px 0;white-space:nowrap;font-size:13px;font-weight:900;letter-spacing:.13em}
+    .ticker-inner{display:flex;justify-content:space-around;gap:35px;min-width:800px}
+    section{padding:88px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 42px}.section-head h2{font-family:"Playfair Display",serif;font-size:clamp(38px,5vw,56px);line-height:1.05;letter-spacing:-.04em;margin:14px 0}
+    .section-head p{color:var(--muted);line-height:1.8}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.feature{background:var(--paper);padding:30px;border-radius:20px;border:1px solid #f0e5d2}.feature-icon{font-size:30px;margin-bottom:18px}.feature h3{font-size:17px;margin-bottom:9px}.feature p{font-size:13px;line-height:1.75;color:var(--muted);margin:0}
+    .story{background:#f5e9d2}.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}.story-image{position:relative}.story-image img{height:480px;width:100%;object-fit:cover;border-radius:22px}.story-image:after{content:"";position:absolute;inset:14px -14px -14px 14px;border:2px solid var(--orange);border-radius:22px;z-index:0}.story-image img{position:relative;z-index:1}
+    .story-copy h2{font-family:"Playfair Display",serif;font-size:clamp(38px,5vw,58px);line-height:1.04;letter-spacing:-.04em;margin:15px 0}.story-copy p{color:var(--muted);line-height:1.9;font-size:15px}
+    .product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.product{background:var(--paper);border-radius:20px;overflow:hidden;border:1px solid #f0e5d2;transition:.25s}.product:hover{transform:translateY(-6px);box-shadow:0 18px 35px rgba(72,47,15,.09)}.product img{width:100%;height:250px;object-fit:cover}.product-info{padding:22px}.product-info small{color:var(--orange);font-size:10px;font-weight:900;letter-spacing:.14em;text-transform:uppercase}.product-info h3{font-family:"Playfair Display",serif;font-size:25px;margin:8px 0}.product-info p{font-size:13px;line-height:1.7;color:var(--muted);margin:0}
+    .order{background:var(--green);color:#fff8e9;position:relative;overflow:hidden}.order:after{content:"C";position:absolute;font-family:"Playfair Display",serif;font-size:480px;line-height:1;color:rgba(255,255,255,.045);right:-20px;bottom:-170px}
+    .order-grid{position:relative;z-index:1;display:grid;grid-template-columns:1fr .9fr;gap:60px;align-items:center}.order h2{font-family:"Playfair Display",serif;font-size:clamp(42px,5vw,62px);line-height:1.03;letter-spacing:-.04em;margin:16px 0}.order p{color:#d8ddcf;line-height:1.8;max-width:460px}.order-form{background:var(--paper);color:var(--ink);padding:28px;border-radius:22px}.order-form label{display:block;font-size:12px;font-weight:800;margin:0 0 7px}.order-form input,.order-form select,.order-form textarea{width:100%;border:1px solid #e7dccb;border-radius:10px;background:#fff;padding:13px 14px;font:inherit;font-size:14px;margin-bottom:16px;outline:none}.order-form input:focus,.order-form select:focus,.order-form textarea:focus{border-color:var(--orange)}.order-form textarea{min-height:80px;resize:vertical}.order-form .btn{width:100%}.form-hint{font-size:11px;color:var(--muted);line-height:1.5;margin:12px 0 0}
+    footer{padding:28px 0;background:#21180f;color:#e8ddcb}.footer-row{display:flex;align-items:center;justify-content:space-between;gap:20px;font-size:12px}.footer-brand{font-size:19px;font-weight:900;letter-spacing:.1em}.footer-brand span{color:var(--gold)}
+    @media(max-width:800px){.navlinks{gap:14px}.navlinks a:not(.nav-cta){display:none}.hero-grid,.story-grid,.order-grid{grid-template-columns:1fr}.hero{padding-top:42px}.hero-photo{max-width:600px;margin:0 auto}.hero-photo img{height:390px}.hero-grid{gap:34px}.features,.product-grid{grid-template-columns:1fr 1fr}.story-grid{gap:40px}.story-image img{height:370px}.order-grid{gap:28px}}
+    @media(max-width:520px){.wrap{width:min(100% - 30px,1160px)}.nav{height:66px}.brand{font-size:20px}.nav-cta{padding:11px 16px;font-size:11px}.hero{padding-bottom:55px}.hero-photo img{height:310px}.stamp{width:88px;height:88px;font-size:10px;left:-8px}.hero-copy{font-size:15px}.features,.product-grid{grid-template-columns:1fr}.feature{padding:24px}.product img{height:230px}section{padding:66px 0}.story-image img{height:300px}.order-form{padding:21px}.footer-row{flex-direction:column;text-align:center}.ticker-inner{justify-content:flex-start;padding-left:18px}}
+  </style>
+</head>
+<body>
+  <div class="topline">A little crunch makes everything better ✦</div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#home">CORN<span>ICK.</span></a>
+      <nav class="navlinks" aria-label="Main navigation">
+        <a href="#why">Why Cornick</a><a href="#product">Our Cornick</a><a href="#order" class="nav-cta">Order now ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">The snack worth sharing</div>
+          <h1>Big crunch.<br><em>Bold</em> flavor.</h1>
+          <p class="hero-copy">Meet Cornick — the golden, crunchy snack that brings a little extra joy to every break. One handful is never quite enough.</p>
+          <div class="hero-actions"><a class="btn" href="#order">Get your Cornick ↗</a><a class="text-link" href="#product">Discover the crunch ↓</a></div>
+          <div class="hero-note"><span class="spark">✳</span> Perfect for snack breaks, sharing, and satisfying cravings.</div>
+        </div>
+        <div class="hero-photo">
+          <img src="images/cornick-tray.jpg" alt="Golden crunchy cornick in a yellow tray">
+          <div class="stamp">CRUNCH<br>HAPPY<br>✳ EVERY DAY</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="ticker"><div class="ticker-inner"><span>GOLDEN CRUNCH ✳</span><span>SNACK HAPPY ✳</span><span>SHARE THE JOY ✳</span><span>GOLDEN CRUNCH ✳</span></div></div>
+
+    <section id="why">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">Why you'll love it</div><h2>Small bites.<br>Big snack energy.</h2><p>That satisfying crunch makes ordinary moments feel a little more special.</p></div>
+        <div class="features">
+          <article class="feature"><div class="feature-icon">🌽</div><h3>Golden goodness</h3><p>A classic corn snack with a golden, bite-sized look that’s hard to resist.</p></article>
+          <article class="feature"><div class="feature-icon">✨</div><h3>Crunch in every bite</h3><p>Bring on the satisfying crunch whenever you need a tasty little break.</p></article>
+          <article class="feature"><div class="feature-icon">🤎</div><h3>Made for sharing</h3><p>Put a bowl on the table and make snack time a moment everyone can enjoy.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="story">
+      <div class="wrap story-grid">
+        <div class="story-image"><img src="images/cornick-garlic.jpg" alt="A bowl of cornick with garlic and red chili peppers"></div>
+        <div class="story-copy"><div class="eyebrow">Your new snack-time favorite</div><h2>One taste.<br>Instant good mood.</h2><p>Whether you’re watching your favorite show, taking a quick study break, or catching up with friends, Cornick belongs in the moment. Grab a handful, pass the bowl, and enjoy the crunch.</p><a class="btn" href="#order">Make it snack time ↗</a></div>
+      </div>
+    </section>
+
+    <section id="product">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">Meet the snack</div><h2>Ready for your<br>next crunchy moment?</h2><p>Take a closer look at the golden goodness. Ask us about available sizes and flavors.</p></div>
+        <div class="product-grid">
+          <article class="product"><img src="images/cornick-tray.jpg" alt="Cornick piled in a yellow tray"><div class="product-info"><small>The classic look</small><h3>Golden Cornick</h3><p>Golden, bite-sized crunch for your everyday snack cravings.</p></div></article>
+          <article class="product"><img src="images/cornick-garlic.jpg" alt="Cornick served with garlic and chili"><div class="product-info"><small>Snack inspiration</small><h3>Garlic & Chili Mood</h3><p>Love bold snack ideas? Ask us what flavor options are available.</p></div></article>
+          <article class="product"><img src="images/cornick-bowl.jpg" alt="A large bowl filled with crunchy cornick"><div class="product-info"><small>Share the crunch</small><h3>Bowl of Happiness</h3><p>Perfect for putting in the middle of the table and sharing around.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="order" id="order">
+      <div class="wrap order-grid">
+        <div><div class="eyebrow" style="color:#f6bd3d">Your cravings called</div><h2>Let's get<br>you some<br>Cornick.</h2><p>Send your order details and we’ll help you with the next step. Message us for current prices, sizes, and availability.</p></div>
+        <form class="order-form" id="orderForm">
+          <label for="customer">Your name</label><input id="customer" name="customer" placeholder="e.g. Alex" required>
+          <label for="quantity">How many packs?</label><select id="quantity" name="quantity"><option>1 pack</option><option>2 packs</option><option>3 packs</option><option>5 packs</option><option>10 packs</option><option>I'll ask first</option></select>
+          <label for="preference">Flavor / preference (optional)</label><input id="preference" name="preference" placeholder="Tell us what you're looking for">
+          <label for="notes">Extra notes</label><textarea id="notes" name="notes" placeholder="Your questions or delivery details"></textarea>
+          <button class="btn" type="submit">Prepare my order ↗</button>
+          <p class="form-hint">This demo form prepares an order message. Add your real WhatsApp number in the website settings to receive orders directly.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap footer-row"><div class="footer-brand">CORN<span>ICK.</span></div><div>Big crunch. Bold flavor. Good vibes.</div><div>© <span id="year"></span> Cornick. All rights reserved.</div></div></footer>
+  <script>
+    // IMPORTANT: Replace this with your WhatsApp number in international format.
+    // Example for a Philippine number: 639171234567 (no + sign or spaces).
+    const WHATSAPP_NUMBER = "639XXXXXXXXX";
+    document.getElementById("year").textContent = new Date().getFullYear();
+    document.getElementById("orderForm").addEventListener("submit", function(event) {
+      event.preventDefault();
+      const data = new FormData(this);
+      const message = [
+        "Hi! I'd like to order Cornick.",
+        "Name: " + data.get("customer"),
+        "Quantity: " + data.get("quantity"),
+        "Flavor / preference: " + (data.get("preference") || "Please share available options"),
+        "Notes: " + (data.get("notes") || "None")
+      ].join("\\n");
+      if (WHATSAPP_NUMBER.includes("X")) {
+        alert("Your order message is ready! The website owner needs to add their WhatsApp number in index.html (search for WHATSAPP_NUMBER) to enable direct ordering.");
+        return;
+      }
+      window.open("https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(message), "_blank");
+    });
+  </script>
+</body>
+</html>
